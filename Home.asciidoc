@@ -11,3 +11,6 @@ This wiki stores various resources related to data analytics.
 * http://rogerdudler.github.io/git-guide/[Simple Git Tutorial^]
 * http://gitimmersion.com[Git Immersion - A Detailed Tutorial^]
 * https://guides.github.com[GitHub guides on various related topics^]
+
+** Miscellaneous help links 
+* http://johnmacfarlane.net/pandoc/[Pandoc - Swiss army-knife for converting from one markup format to another^] 
