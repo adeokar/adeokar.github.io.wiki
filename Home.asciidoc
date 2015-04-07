@@ -1,3 +1,5 @@
 Welcome to the adeokar.github.io wiki!
 
 This wiki stores various resources related to data analytics.
+
+http://hyperpolyglot.org/lightweight-markup
