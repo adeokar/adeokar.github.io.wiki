@@ -1,6 +1,6 @@
 # Frameworks / Tools
 * [Cubes](http://cubes.databrewery.org)
-    * (Talk at PyCon 2014](https://us.pycon.org/2014/schedule/presentation/127/)
+    * [Talk at PyCon 2014](https://us.pycon.org/2014/schedule/presentation/127/)
 * [Bubbles - Python ETL Framework](http://bubbles.databrewery.org/index.html)
     * [Blog article on Bubbles](http://okfnlabs.org/blog/2014/09/01/bubbles-python-etl.html)
 * [pygrametl - Python ETL Framework](http://pygrametl.org)
