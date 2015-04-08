@@ -2,11 +2,10 @@ Welcome to the adeokar.github.io wiki!
 
 This wiki stores various resources related to data analytics.
 
-** Some help links for Wiki 
-[Hyperglot: Commonly Used Features in a Side-by-Side Format](http://hyperpolyglot.org/)
-* http://hyperpolyglot.org/[Hyperglot: Commonly Used Features in a Side-by-Side Format^] 
-* http://hyperpolyglot.org/lightweight-markup[Hyperglot -> Comparing various edit modes in Wiki^] 
-* http://asciidoctor.org/docs/asciidoc-writers-guide/[AsciiDoc Writer's Guide^]
+### Some help links for Wiki 
+* [Hyperglot: Commonly Used Features in a Side-by-Side Format](http://hyperpolyglot.org/) 
+* [Hyperglot -> Comparing various edit modes in Wiki](http://hyperpolyglot.org/lightweight-markup) 
+* [AsciiDoc Writer's Guide](http://asciidoctor.org/docs/asciidoc-writers-guide/)
 
 ** Git help links
 * http://rogerdudler.github.io/git-guide/[Simple Git Tutorial^]
