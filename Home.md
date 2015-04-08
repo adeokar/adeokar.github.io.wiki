@@ -6,6 +6,7 @@ This wiki stores various resources related to data analytics.
 * [Hyperglot: Comparing various edit modes in Wiki](http://hyperpolyglot.org/lightweight-markup) 
 * [Hyperglot: Commonly used features in a side-by-side format](http://hyperpolyglot.org/) 
 * [Markdown syntax](http://daringfireball.net/projects/markdown/syntax)
+* [Markdown syntax cheatsheet](http://markable.in/file/aa191728-9dc7-11e1-91c7-984be164924a/)
 * [AsciiDoc writer's guide](http://asciidoctor.org/docs/asciidoc-writers-guide/)
 
 #### Git help links
