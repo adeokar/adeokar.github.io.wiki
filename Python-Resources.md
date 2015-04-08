@@ -1,3 +1,7 @@
+# Packages and Tools
+* [LIBSVM - A Library for Support Vector Machines](http://www.csie.ntu.edu.tw/~cjlin/libsvm/)
+    * [Simple guide for SVM analysis](http://www.csie.ntu.edu.tw/~cjlin/papers/guide/guide.pdf)
+
 **The Hitchhiker’s Guide to Python!**
 
 This opinionated guide exists to provide both novice and expert Python
