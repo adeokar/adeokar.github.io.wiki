@@ -1,5 +1,6 @@
 # Academic Writing
 * LaTeX for Reseachers - [Part 1](http://www.schuetzler.net/blog/latex-for-researchers-pt-1/), [Part 2](http://www.schuetzler.net/blog/latex-for-researchers-pt-2/), [Part 3](http://www.schuetzler.net/blog/latex-for-researchers-pt-3/), [ICIS Template](http://www.schuetzler.net/blog/latex-icis-template/)
+* [ShareLaTeX Documentation with Examples](https://www.sharelatex.com/learn/Main_Page)
 
 # Presentations
 * [Quick tour of Beamer](http://heather.cs.ucdavis.edu/~matloff/beamer.html) 
