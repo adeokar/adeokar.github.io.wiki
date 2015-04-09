@@ -10,6 +10,7 @@
 ## Blogs
 * [Patrick Nicholas - author of Scala for Machine Learning book](http://patricknicolas.blogspot.com)
 * [Tutorials about the Scala programming language - author of Scala Cookbook book](http://alvinalexander.com/scala)
+* [Three Reasons a Data Engineer Should Learn Scala](https://www.hakkalabs.co/articles/three-reasons-data-eng-learn-scala)
 
 ## Books
 * [Scala for Machine Learning](https://www.packtpub.com/big-data-and-business-intelligence/scala-machine-learning)
