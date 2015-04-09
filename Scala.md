@@ -1,5 +1,6 @@
 ## Scala Programming Language
 * [Scala Homepage](http://www.scala-lang.org)
+* [Scala Documentation](http://www.scala-lang.org/documentation/)
 
 ## Machine Learning with Scala
 * [ScalaNLP: Scientific Computing, Machine Learning, and Natural Language Processing](http://www.scalanlp.org)
