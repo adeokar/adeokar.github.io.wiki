@@ -7,6 +7,6 @@
 * [The Data Engineering Ecosystem](http://insightdataengineering.com/blog/The-Data-Engineering-Ecosystem-An-Interactive-Map.html): [An Interactive Map](http://insightdataengineering.com/blog/pipeline_map.html)
 * [Data Science vs Data Engineering](http://insightdataengineering.com/blog/Data_Science_vs_Data_Engineering.html)
 
-## Frameworks / Projects
+## Frameworks / Projects / Libraries
 * [Stanford Engineering Projects](http://ppl.stanford.edu/main/projects.html)
 * [Curated List of Machine Learning Libraries in Various Programming Languages](https://github.com/josephmisiti/awesome-machine-learning)
