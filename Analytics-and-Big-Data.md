@@ -11,3 +11,7 @@
 * [Curated List of Awesome Machine Learning Libraries in Various Programming Languages](https://github.com/josephmisiti/awesome-machine-learning), and [Curated List of Awesome Awesomeness!](https://github.com/bayandin/awesome-awesomeness)
 * [Encog Machine Learning Framework](http://www.heatonresearch.com/encog)
 * [Stanford Engineering Projects](http://ppl.stanford.edu/main/projects.html)
+
+## Software as a Service
+* [Kinematic by Docker](https://kitematic.com)
+* [Docker Registrt](https://registry.hub.docker.com), [Docker Documentation](http://docs.docker.com) 
