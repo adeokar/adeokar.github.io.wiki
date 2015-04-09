@@ -1,6 +1,7 @@
 # Packages and Tools
 * [LIBSVM - A Library for Support Vector Machines](http://www.csie.ntu.edu.tw/~cjlin/libsvm/)
     * [Simple guide for SVM analysis](http://www.csie.ntu.edu.tw/~cjlin/papers/guide/guide.pdf), [LIBSVM Implementation Doc](http://www.csie.ntu.edu.tw/~cjlin/papers/libsvm.pdf), [GitHub location](https://github.com/cjlin1/libsvm).
+* [MLib - Spark's Scalable Machine Learning Library](https://spark.apache.org/docs/latest/mllib-guide.html)
 
 **The Hitchhiker’s Guide to Python!**
 
