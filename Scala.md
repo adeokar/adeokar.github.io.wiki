@@ -1,3 +1,5 @@
+## Scala Programming Language
+* [Scala Homepage](http://www.scala-lang.org)
 
 ## Machine Learning with Scala
 * [ScalaNLP: Scientific Computing, Machine Learning, and Natural Language Processing](http://www.scalanlp.org)
@@ -6,6 +8,7 @@
 
 ## Blogs
 * [Patrick Nicholas - author of Scala for Machine Learning book](http://patricknicolas.blogspot.com)
+* [Tutorials about the Scala programming language - author of Scala Cookbook book](http://alvinalexander.com/scala)
 
 ## Books
 * [Scala for Machine Learning](https://www.packtpub.com/big-data-and-business-intelligence/scala-machine-learning)
