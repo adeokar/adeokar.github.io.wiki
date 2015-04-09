@@ -8,5 +8,6 @@
 * [Data Science vs Data Engineering](http://insightdataengineering.com/blog/Data_Science_vs_Data_Engineering.html)
 
 ## Frameworks / Projects / Libraries
-* [Stanford Engineering Projects](http://ppl.stanford.edu/main/projects.html)
 * [Curated List of Machine Learning Libraries in Various Programming Languages](https://github.com/josephmisiti/awesome-machine-learning)
+* [Encog Machine Learning Framework](http://www.heatonresearch.com/encog)
+* [Stanford Engineering Projects](http://ppl.stanford.edu/main/projects.html)
