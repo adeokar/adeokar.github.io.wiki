@@ -9,3 +9,4 @@
 
 ## Frameworks / Projects
 * [Stanford Engineering Projects](http://ppl.stanford.edu/main/projects.html)
+* [Curated List of Machine Learning Libraries in Various Programming Languages](https://github.com/josephmisiti/awesome-machine-learning)
