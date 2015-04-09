@@ -7,5 +7,5 @@
 * [The Data Engineering Ecosystem](http://insightdataengineering.com/blog/The-Data-Engineering-Ecosystem-An-Interactive-Map.html): [An Interactive Map](http://insightdataengineering.com/blog/pipeline_map.html)
 * [Data Science vs Data Engineering](http://insightdataengineering.com/blog/Data_Science_vs_Data_Engineering.html)
 
-## Apache Spark
-* [Working with Apache Spark: Highlights from projects built in three weeks](http://www.insightdataengineering.com/blog/Working-With-Apache-Spark.html)
+## Frameworks / Projects
+* [Stanford Engineering Projects](http://ppl.stanford.edu/main/projects.html)
