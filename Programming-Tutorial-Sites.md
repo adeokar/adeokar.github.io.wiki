@@ -2,3 +2,5 @@
 * [PluralSight](http://www.pluralsight.com)
 * [Upcase](https://upcase.com/join)
 * [Udemy](https://www.udemy.com/)
+* [PSU Lynda.com](http://alias.libraries.psu.edu/ERESOURCES/PSU01590)
+* [Lynda.com](http://www.lynda.com)
