@@ -10,3 +10,4 @@
 * [User Guide](http://texdoc.net/texmf-dist/doc/latex/beamer/doc/beameruserguide.pdf) (PDF) 
     * [Precise positioning in LaTeX beamer](http://blogs.helsinki.fi/smsiltan/2012/10/12/precise-positioning-in-latex-beamer/)
     * [Including movies in LaTeX beamer](http://blogs.helsinki.fi/smsiltan/2012/10/16/including-movies-in-latex-beamer/)
+    * [Changing position of figure in beamer](http://tex.stackexchange.com/questions/114908/change-position-of-figure-in-beamer)
