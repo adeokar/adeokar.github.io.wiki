@@ -2,6 +2,7 @@
 * [LIBSVM - A Library for Support Vector Machines](http://www.csie.ntu.edu.tw/~cjlin/libsvm/)
     * [Simple guide for SVM analysis](http://www.csie.ntu.edu.tw/~cjlin/papers/guide/guide.pdf), [LIBSVM Implementation Doc](http://www.csie.ntu.edu.tw/~cjlin/papers/libsvm.pdf), [GitHub location](https://github.com/cjlin1/libsvm).
 * [MLib - Spark's Scalable Machine Learning Library](https://spark.apache.org/docs/latest/mllib-guide.html)
+* [The Dato Machine Learning Platform](https://dato.com/products/index.html)
 
 **The Hitchhiker’s Guide to Python!**
 
@@ -408,3 +409,12 @@ Natural Language Processing with Python – Analyzing Text with the Natural
 Language Toolkit by Steven Bird, Ewan Klein, and Edward Loper
 
 [http://www.nltk.org/book/](http://www.nltk.org/book/)
+
+***
+
+## Kaggle - Bike Sharing Demand 
+[Kaggle - Forecast use of a city bikeshare system](https://www.kaggle.com/c/bike-sharing-demand)
+[Forecast Use of a City Bikeshare System using GraphLab Create](https://dato.com/learn/gallery/notebooks/kaggle_bike_share_prediction.html)
+[Using Gradient Boosted Trees to Predict Bike Sharing Demand](http://blog.dato.com/using-gradient-boosted-trees-to-predict-bike-sharing-demand)
+
+***
