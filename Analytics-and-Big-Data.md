@@ -16,7 +16,12 @@
 
 ### Comparison of Data Mining Tools
 * [Forum Post - Why did you choose RapidMiner?](http://rapid-i.com/rapidforum/index.php?PHPSESSID=dcecce8d733649a19eedf127eed25879&/topic,362.0.html)
+* [Forum Post - Difference between WEKA and RapidMiner](http://rapid-i.com/rapidforum/index.php?topic=501.0)
+* [Blog Post - Orange, R, RapidMiner, Statistica and WEKA](http://blog.samibadawi.com/2010/06/orange-r-rapidminer-statistica-and-weka.html)
 
 ## Software as a Service
 * [Kinematic by Docker](https://kitematic.com)
 * [Docker Registrt](https://registry.hub.docker.com), [Docker Documentation](http://docs.docker.com) 
+
+## Interesting Blogs to Read
+* [AI Computer Vision: Machine learning, natural language processing and ShapeLogic by Sami Badawi](http://blog.samibadawi.com)
