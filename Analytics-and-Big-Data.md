@@ -12,6 +12,9 @@
 * [Encog Machine Learning Framework](http://www.heatonresearch.com/encog)
 * [Stanford Engineering Projects](http://ppl.stanford.edu/main/projects.html)
 
+### Comparison of Data Mining Tools
+* [Forum Post - Why did you choose RapidMiner?](http://rapid-i.com/rapidforum/index.php?PHPSESSID=dcecce8d733649a19eedf127eed25879&/topic,362.0.html)
+
 ## Software as a Service
 * [Kinematic by Docker](https://kitematic.com)
 * [Docker Registrt](https://registry.hub.docker.com), [Docker Documentation](http://docs.docker.com) 
