@@ -7,3 +7,4 @@
 ### Blog Posts - Pelican and GitHub Pages
 * [Blogging on The Shoulders of Pelican, Markdown & Github Pages](http://martinbrochhaus.com/pelican2.html)
 * [Getting Started With Pelican and GitHub Pages](http://www.mattmakai.com/introduction-to-pelican.html)
+* [Pelican Tutorials](https://github.com/getpelican/pelican/wiki/Tutorials)
