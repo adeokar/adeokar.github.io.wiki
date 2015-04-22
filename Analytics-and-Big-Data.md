@@ -7,10 +7,11 @@
 * [The Data Engineering Ecosystem](http://insightdataengineering.com/blog/The-Data-Engineering-Ecosystem-An-Interactive-Map.html): [An Interactive Map](http://insightdataengineering.com/blog/pipeline_map.html)
 * [Data Science vs Data Engineering](http://insightdataengineering.com/blog/Data_Science_vs_Data_Engineering.html)
 
-## Frameworks / Projects / Libraries
+## Frameworks / Projects / Libraries / Tools
 * [Curated List of Awesome Machine Learning Libraries in Various Programming Languages](https://github.com/josephmisiti/awesome-machine-learning), and [Curated List of Awesome Awesomeness!](https://github.com/bayandin/awesome-awesomeness)
 * [Encog Machine Learning Framework](http://www.heatonresearch.com/encog)
 * [Stanford Engineering Projects](http://ppl.stanford.edu/main/projects.html)
+* [RapidMiner Studio](https://rapidminer.com/products/studio/)
 * [DataCleaner](http://datacleaner.org)
 
 ### Comparison of Data Mining Tools
