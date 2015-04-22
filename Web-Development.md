@@ -5,5 +5,5 @@
 * [Using Pelican to generate and manage static websites](http://www.ifnamemain.com/posts/2014/May/30/pelican_python/)
 
 ### Blog Posts - Pelican and GitHub Pages
-     * [Blogging on The Shoulders of Pelican, Markdown & Github Pages](http://martinbrochhaus.com/pelican2.html)
-     * [Getting Started With Pelican and GitHub Pages](http://www.mattmakai.com/introduction-to-pelican.html)
+* [Blogging on The Shoulders of Pelican, Markdown & Github Pages](http://martinbrochhaus.com/pelican2.html)
+* [Getting Started With Pelican and GitHub Pages](http://www.mattmakai.com/introduction-to-pelican.html)
