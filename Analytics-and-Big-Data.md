@@ -11,6 +11,7 @@
 * [Curated List of Awesome Machine Learning Libraries in Various Programming Languages](https://github.com/josephmisiti/awesome-machine-learning), and [Curated List of Awesome Awesomeness!](https://github.com/bayandin/awesome-awesomeness)
 * [Encog Machine Learning Framework](http://www.heatonresearch.com/encog)
 * [Stanford Engineering Projects](http://ppl.stanford.edu/main/projects.html)
+* [DataCleaner](http://datacleaner.org)
 
 ### Comparison of Data Mining Tools
 * [Forum Post - Why did you choose RapidMiner?](http://rapid-i.com/rapidforum/index.php?PHPSESSID=dcecce8d733649a19eedf127eed25879&/topic,362.0.html)
