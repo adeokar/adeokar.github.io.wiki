@@ -1,3 +1,5 @@
+# SQL Server 2014 Resources
+* [Implementing a Data Warehouse with SQL Server Jump Start](http://www.microsoftvirtualacademy.com/training-courses/implementing-a-data-warehouse-with-sql-server-jump-start)
 # SQL Server 2014 vs. SAP Hana
 * [Can Microsoft's SQL Server 2014 Compete with SAP HANA? (May 2014)](http://www.toptechnews.com/article/index.php?story_id=0020008P9YXI)
 * [SQL Server Database Features - Microsoft Documentation](https://msdn.microsoft.com/en-us/library/hh230827.aspx)
