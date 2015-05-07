@@ -10,4 +10,4 @@
 * [MUSIC 004](http://online.aanda.psu.edu/music004)
 
 ## Technologies/Tools
-* (YouSeeU)[https://www.youseeu.com]
+* [YouSeeU](https://www.youseeu.com)
