@@ -1,3 +1,9 @@
+# MIS 447 Resources
+* [Download the Database Files](http://msftdbprodsamples.codeplex.com/releases/view/55330)
+    * AdventureWorks2012
+    * AdventureWorksDW2012
+    * AdventureWorksLT2012
+
 # SQL Server 2014 Resources
 * [Implementing a Data Warehouse with SQL Server Jump Start](http://www.microsoftvirtualacademy.com/training-courses/implementing-a-data-warehouse-with-sql-server-jump-start)
 # SQL Server 2014 vs. SAP Hana
