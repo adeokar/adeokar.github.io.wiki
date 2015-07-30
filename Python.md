@@ -272,8 +272,8 @@ Language Toolkit by Steven Bird, Ewan Klein, and Edward Loper
 
 ### Kaggle ###
 * **Bike Sharing Demand**: [Forecast use of a city bikeshare system](https://www.kaggle.com/c/bike-sharing-demand)
-** [Forecast Use of a City Bikeshare System using GraphLab Create](https://dato.com/learn/gallery/notebooks/kaggle_bike_share_prediction.html)
-** [Using Gradient Boosted Trees to Predict Bike Sharing Demand](http://blog.dato.com/using-gradient-boosted-trees-to-predict-bike-sharing-demand)
+    * [Forecast Use of a City Bikeshare System using GraphLab Create](https://dato.com/learn/gallery/notebooks/kaggle_bike_share_prediction.html)
+    * [Using Gradient Boosted Trees to Predict Bike Sharing Demand](http://blog.dato.com/using-gradient-boosted-trees-to-predict-bike-sharing-demand)
 
 **[Continuations Made Simple and Illustrated 
 Denys Duchier]**(https://www.ps.uni-saarland.de/~duchier/python/continuations.html)
