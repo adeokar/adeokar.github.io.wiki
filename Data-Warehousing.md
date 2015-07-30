@@ -32,4 +32,4 @@
 * [Python for BI](http://www.slideshare.net/Stiivi/python-business-intelligence-pydata-2012-talk) - Talk at PyData 2012
 
 ## Related Courses
-* [CS 345: Topcis in Data Warehousing] @ Stanford: Autumn 2004(http://web.stanford.edu/class/cs345/)
+* [CS 345: Topcis in Data Warehousing](http://web.stanford.edu/class/cs345/) @ Stanford: Autumn 2004
