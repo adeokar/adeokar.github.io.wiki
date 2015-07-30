@@ -25,3 +25,6 @@
 
 ## Interesting Blogs to Read
 * [AI Computer Vision: Machine learning, natural language processing and ShapeLogic by Sami Badawi](http://blog.samibadawi.com)
+
+## Concepts
+* [Likelihood Ratios, Odds, and Probabilities](http://omerad.msu.edu/ebm/Diagnosis/Diagnosis7.html)
