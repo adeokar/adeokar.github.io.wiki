@@ -28,5 +28,5 @@
 
 ## Concepts
 * [Likelihood Ratios, Odds, and Probabilities](http://omerad.msu.edu/ebm/Diagnosis/Diagnosis7.html)
-* [Maximum Likelihood Estimation and Bayesian Estimation (Video)](https://www.youtube.com/watch?v=fjqd0gG-5OE)
+* [Maximum Likelihood Estimation and Bayesian Estimation (Video)](https://www.youtube.com/watch?v=fjqd0gG-5OE), [Barry Van Veen's Playlist](https://www.youtube.com/playlist?list=PLGI7M8vwfrFM08D4s2vUGIKRHw7W1rMvG)
 * [An undergraduate course in econometrics by Ben Lambert (Free on YouTube)](http://oxbridge-tutor.co.uk/undergraduate-econometrics-course/)
