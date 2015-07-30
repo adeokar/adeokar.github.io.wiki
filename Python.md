@@ -41,21 +41,15 @@ itter%20data%20from%20the%20API%20with%20Python.ipynb)
 [Articles by Benjamin Bengfort](http://datacommunitydc.org/blog/author/ben/)
 
 **Selected tutorials**
-
-[Natural Language Processing and Big Data: Using NLTK and Hadoop – Talk
+* [Natural Language Processing and Big Data: Using NLTK and Hadoop – Talk
 Overview](http://datacommunitydc.org/blog/2013/05/nlp-and-big-
 data-using-nltk-and-hadoop-talk-overview/)
-
-[Big Data and Natural Language Processing – Part 1](http://datacommunitydc.org/blog/2013/05/big-data-and-nlp/)
-
-[The “Foo” of Big Data – Part 2](http://datacommunitydc.org/blog/2013/05/the-foo-of-big-data/)
-
-[Python’s Natural Language Took Kit (NLTK) and Hadoop – Part 3](http://datacommunitydc.org/blog/2013/05/nltk-hadoop/)
-
-[Hadoop for Preprocessing Language – Part 4](http://datacommunitydc.org/blog/2013/05/hadoop-for-preprocessing-
+* [Big Data and Natural Language Processing – Part 1](http://datacommunitydc.org/blog/2013/05/big-data-and-nlp/)
+* [The “Foo” of Big Data – Part 2](http://datacommunitydc.org/blog/2013/05/the-foo-of-big-data/)
+* [Python’s Natural Language Took Kit (NLTK) and Hadoop – Part 3](http://datacommunitydc.org/blog/2013/05/nltk-hadoop/)
+* [Hadoop for Preprocessing Language – Part 4](http://datacommunitydc.org/blog/2013/05/hadoop-for-preprocessing-
 language/)
-
-[Beyond Preprocessing – Weakly Inferred Meanings – Part 5](http://datacommunitydc.org/blog/2013/05/beyond-preprocessing/)
+* [Beyond Preprocessing – Weakly Inferred Meanings – Part 5](http://datacommunitydc.org/blog/2013/05/beyond-preprocessing/)
 
 [Using Python for scientific/engineering software development - from OpenOpt.org](http://openopt.org/Python_For_Scientific_Engineering)
 
