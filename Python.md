@@ -4,10 +4,7 @@
 * [MLib - Spark's Scalable Machine Learning Library](https://spark.apache.org/docs/latest/mllib-guide.html)
 * [The Dato Machine Learning Platform](https://dato.com/products/index.html)
 
-**The Hitchhiker’s Guide to Python!**
-
-This opinionated guide exists to provide both novice and expert Python
-developers a best-practice handbook to the installation, configuration, and
+**[The Hitchhiker’s Guide to Python!](http://docs.python-guide.org/en/latest/)**: This opinionated guide exists to provide both novice and expert Python developers a best-practice handbook to the installation, configuration, and
 usage of Python on a daily basis.
 
 [http://docs.python-guide.org/en/latest/](http://docs.python-
