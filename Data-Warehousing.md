@@ -33,3 +33,4 @@
 
 ## Related Courses
 * [CS 345: Topcis in Data Warehousing](http://web.stanford.edu/class/cs345/) @ Stanford: Autumn 2004
+* [U Chicago Course on Data Warehousing (Winter 2013)](https://www.classes.cs.uchicago.edu/archive/2013/winter/53017-1/)
