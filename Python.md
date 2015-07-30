@@ -125,54 +125,43 @@ multiindex)
 
 
 **Tutorials with scikit-learn**
-
-https://www.kaggle.com/wiki/GettingStartedWithPythonForDataScience/history/971
-
-[http://blog.yhathq.com/posts/naive-bayes-in-
+* [https://www.kaggle.com/wiki/GettingStartedWithPythonForDataScience/history/971](https://www.kaggle.com/wiki/GettingStartedWithPythonForDataScience/history/971)
+* [http://blog.yhathq.com/posts/naive-bayes-in-
 python.html](http://blog.yhathq.com/posts/naive-bayes-in-python.html)
-
-[http://blog.yhathq.com/posts/classification-using-knn-and-
+* [http://blog.yhathq.com/posts/classification-using-knn-and-
 python.html](http://blog.yhathq.com/posts/classification-using-knn-and-
 python.html)
-
-[http://blog.yhathq.com/posts/predicting-customer-churn-with-
+* [http://blog.yhathq.com/posts/predicting-customer-churn-with-
 sklearn.html](http://blog.yhathq.com/posts/predicting-customer-churn-with-
 sklearn.html)
-
-[http://nbviewer.ipython.org/github/yhat/DataGotham2013/blob/master/notebooks/
+* [http://nbviewer.ipython.org/github/yhat/DataGotham2013/blob/master/notebooks/
 4%20-%20scikit-learn%20basics.ipynb](http://nbviewer.ipython.org/github/yhat/D
 ataGotham2013/blob/master/notebooks/4%20-%20scikit-learn%20basics.ipynb)
-
-[http://blog.yhathq.com/posts/data-science-in-python-
+* [http://blog.yhathq.com/posts/data-science-in-python-
 tutorial.html](http://blog.yhathq.com/posts/data-science-in-python-
 tutorial.html)
-
-[http://zacstewart.com/2014/08/05/pipelines-of-featureunions-of-
+* [http://zacstewart.com/2014/08/05/pipelines-of-featureunions-of-
 pipelines.html](http://zacstewart.com/2014/08/05/pipelines-of-featureunions-
 of-pipelines.html)
-
-[http://zacstewart.com/2013/11/27/kaggle-see-click-predict-fix-
+* [http://zacstewart.com/2013/11/27/kaggle-see-click-predict-fix-
 postmortem.html](http://zacstewart.com/2013/11/27/kaggle-see-click-predict-
 fix-postmortem.html)
-
-[http://www.ajbradley.com/blog/20130622](http://www.ajbradley.com/blog/2013062
+* [http://www.ajbradley.com/blog/20130622](http://www.ajbradley.com/blog/2013062
 2)
-
-[http://nbviewer.ipython.org/github/fonnesbeck/Bios366/blob/master/notebooks/S
+* [http://nbviewer.ipython.org/github/fonnesbeck/Bios366/blob/master/notebooks/S
 ection6_1-Scikit-Learn.ipynb](http://nbviewer.ipython.org/github/fonnesbeck/Bi
 os366/blob/master/notebooks/Section6_1-Scikit-Learn.ipynb)
-
-[http://www.astro.washington.edu/users/vanderplas/speaking.html](http://www.as
+* [http://www.astro.washington.edu/users/vanderplas/speaking.html](http://www.as
 tro.washington.edu/users/vanderplas/speaking.html) - Number of tutorial videos
 on scikit-learn
-
-****
-
-**SciKit-Learn Laboratory**
-
-[https://github.com/EducationalTestingService/skll](https://github.com/Educati
-onalTestingService/skll)
-
+* [Exploring Machine Learning with Scikit-learn - PyCon 2014](https://www.youtube.com/watch?t=5606&v=HjAB45qsx_c)
+* [Jake VanderPlas - Machine Learning with Scikit-Learn (I) - PyCon 2015](https://www.youtube.com/watch?v=L7R4HUQ-eQ0)
+* [Data Science and (Unsupervised) Machine Learning with scikit-learn](https://www.youtube.com/watch?v=2lpS6gUwiJQ)
+* [Tutorial: scikit-learn - Machine Learning in Python with Contributor Jake VanderPlas](https://www.youtube.com/watch?v=cHZONQ2-x7I)
+* [Introduction to Scikit Learn](https://www.youtube.com/watch?v=BJ5ARpYYI-c)
+* [Scikit-learn to "learn them all"](https://www.youtube.com/watch?v=zVPfVkC5qDk)
+* [Python Machine learning with SKLearn Tutorial for Investing - Intro](https://www.youtube.com/watch?v=URTZ2jKCgBc)
+* **[SciKit-Learn Laboratory](https://github.com/EducationalTestingService/skll)**
 
 **mlpy - Machine Learning Python**
 
