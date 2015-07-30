@@ -30,3 +30,6 @@
 ## Talks
 * How to Build a SQL-based Data Warehouse for 100+ Billion Rows in Python [Presentation Video](https://www.youtube.com/watch?v=xnfnv6WT1Ng) [Slides](http://tuulos.github.io/pydata-2014/#/)
 * [Python for BI](http://www.slideshare.net/Stiivi/python-business-intelligence-pydata-2012-talk) - Talk at PyData 2012
+
+## Related Courses
+* [CS 345 @ Stanford: Autumn 2004](http://web.stanford.edu/class/cs345/)
