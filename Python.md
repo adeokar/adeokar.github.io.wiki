@@ -31,22 +31,14 @@ IPython-Notebooks)
 
 [50 Examples for Teaching Python](https://fiftyexamples.readthedocs.org/en/latest/intro.html)
 
-** [Turtle Academy](http://turtleacademy.com/) ** : The easy way to learn programming - Turtle Academy makes it surprisingly easy to start creating amazing shapes
+**[Turtle Academy](http://turtleacademy.com/)** : The easy way to learn programming - Turtle Academy makes it surprisingly easy to start creating amazing shapes
 using the LOGO language
 
-
-Collecting Twitter data from the API using Python
-
-[http://nbviewer.ipython.org/github/alexhanna/hse-twitter/blob/master/docs/Col
-lecting%20Twitter%20data%20from%20the%20API%20with%20Python.ipynb](http://nbvi
+[Collecting Twitter data from the API using Python](http://nbvi
 ewer.ipython.org/github/alexhanna/hse-twitter/blob/master/docs/Collecting%20Tw
 itter%20data%20from%20the%20API%20with%20Python.ipynb)
 
-
-Articles by Benjamin Bengfort
-
-[http://datacommunitydc.org/blog/author/ben/](http://datacommunitydc.org/blog/
-author/ben/)
+[Articles by Benjamin Bengfort](http://datacommunitydc.org/blog/author/ben/)
 
 _Selected tutorials_:
 
