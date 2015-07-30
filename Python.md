@@ -40,56 +40,31 @@ itter%20data%20from%20the%20API%20with%20Python.ipynb)
 
 [Articles by Benjamin Bengfort](http://datacommunitydc.org/blog/author/ben/)
 
-_Selected tutorials_:
+**Selected tutorials**
 
-Natural Language Processing and Big Data: Using NLTK and Hadoop – Talk
-Overview
-
-[http://datacommunitydc.org/blog/2013/05/nlp-and-big-data-using-nltk-and-
-hadoop-talk-overview/](http://datacommunitydc.org/blog/2013/05/nlp-and-big-
+[Natural Language Processing and Big Data: Using NLTK and Hadoop – Talk
+Overview](http://datacommunitydc.org/blog/2013/05/nlp-and-big-
 data-using-nltk-and-hadoop-talk-overview/)
 
-Big Data and Natural Language Processing – Part 1
+[Big Data and Natural Language Processing – Part 1](http://datacommunitydc.org/blog/2013/05/big-data-and-nlp/)
 
-[http://datacommunitydc.org/blog/2013/05/big-data-and-
-nlp/](http://datacommunitydc.org/blog/2013/05/big-data-and-nlp/)
+[The “Foo” of Big Data – Part 2](http://datacommunitydc.org/blog/2013/05/the-foo-of-big-data/)
 
-The “Foo” of Big Data – Part 2
+[Python’s Natural Language Took Kit (NLTK) and Hadoop – Part 3](http://datacommunitydc.org/blog/2013/05/nltk-hadoop/)
 
-[http://datacommunitydc.org/blog/2013/05/the-foo-of-big-
-data/](http://datacommunitydc.org/blog/2013/05/the-foo-of-big-data/)
-
-Python’s Natural Language Took Kit (NLTK) and Hadoop – Part 3
-
-[http://datacommunitydc.org/blog/2013/05/nltk-
-hadoop/](http://datacommunitydc.org/blog/2013/05/nltk-hadoop/)
-
-Hadoop for Preprocessing Language – Part 4
-
-[http://datacommunitydc.org/blog/2013/05/hadoop-for-preprocessing-
-language/](http://datacommunitydc.org/blog/2013/05/hadoop-for-preprocessing-
+[Hadoop for Preprocessing Language – Part 4](http://datacommunitydc.org/blog/2013/05/hadoop-for-preprocessing-
 language/)
 
-Beyond Preprocessing – Weakly Inferred Meanings – Part 5
+[Beyond Preprocessing – Weakly Inferred Meanings – Part 5](http://datacommunitydc.org/blog/2013/05/beyond-preprocessing/)
 
-[http://datacommunitydc.org/blog/2013/05/beyond-
-preprocessing/](http://datacommunitydc.org/blog/2013/05/beyond-preprocessing/)
-
-
-Using Python for scientific/engineering software development - from
-OpenOpt.org
-
-[http://openopt.org/Python_For_Scientific_Engineering](http://openopt.org/Pyth
-on_For_Scientific_Engineering)
+[Using Python for scientific/engineering software development - from OpenOpt.org](http://openopt.org/Python_For_Scientific_Engineering)
 
 
 **Python Tutorial Videos**
-
 [http://pyvideo.org](http://pyvideo.org)
 
 
 **Tutorial for NumPy**
-
 [http://wiki.scipy.org/Tentative_NumPy_Tutorial](http://wiki.scipy.org/Tentati
 ve_NumPy_Tutorial)
 
