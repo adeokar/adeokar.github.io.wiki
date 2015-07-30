@@ -11,8 +11,6 @@ usage of Python on a daily basis.
 
 [How to Develop Quality Python Code: Workflows and Development Tools](https://districtdatalabs.silvrback.com/how-to-develop-quality-python-code), [Main Site](https://districtdatalabs.silvrback.com/)
 
-[Getting Started with Python for Data Science](https://www.kaggle.com/wiki/GettingStartedWithPythonForDataScience)
-
 [Python Scientific Lecture Notes](https://scipy-lectures.github.io/index.html) -> [Understanding indexing and slicing of arrays](http://scipy-lectures.github.io/intro/numpy/numpy.html#indexing-and-
 slicing)
 
@@ -70,62 +68,24 @@ In command prompt, you type ?
 e.g., array?
 
 
-**Tutorial for Pandas**
-
-[http://johnbeieler.org/blog/2013/06/06/using-
-sql/](http://johnbeieler.org/blog/2013/06/06/using-sql/)
-
-10 Minutes Pandas tutorial
-
-[http://pandas.pydata.org/pandas-
-docs/stable/10min.html](http://pandas.pydata.org/pandas-
-docs/stable/10min.html)
-
-What is Pandas?
-
-[http://pandas.pydata.org/pandas-docs/stable/](http://pandas.pydata.org
-/pandas-docs/stable/)
-
-Pandas Cookbook
-
-[http://pandas.pydata.org/pandas-
-docs/stable/cookbook.html#cookbook](http://pandas.pydata.org/pandas-
-docs/stable/cookbook.html#cookbook)
-
-Pandas Tutorial
-
-[http://www.bearrelroll.com/2013/05/python-pandas-
-tutorial/](http://www.bearrelroll.com/2013/05/python-pandas-tutorial/)
-
-[(Tutorial) pandas: Data Handling and Analysis in Python](http://byumcl.bitbucket.org/bootcamp2013/labs/pandas.html)
-
-New York City Condominium Building Pricing Research (Downloaded using
-SourceTree)
-
-[https://github.com/seme0021/nyc-housing](https://github.com/seme0021/nyc-
+**Tutorial: Pandas**
+* [10 Minutes Pandas tutorial](http://pandas.pydata.org/pandas-docs/stable/10min.html)
+* [What is Pandas?](http://pandas.pydata.org/pandas-docs/stable/)
+* [Pandas Cookbook](http://pandas.pydata.org/pandas-docs/stable/cookbook.html#cookbook)
+* [Pandas Tutorial](http://www.bearrelroll.com/2013/05/python-pandas-tutorial/)
+* Tutorial: [pandas: Data Handling and Analysis in Python](http://byumcl.bitbucket.org/bootcamp2013/labs/pandas.html)
+* Tutorial with Example: [New York City Condominium Building Pricing Research (Downloaded using
+SourceTree)](https://github.com/seme0021/nyc-
 housing)
-
-Readings CSV files with Pandas
-
-[http://pandas.pydata.org/pandas-docs/stable/generated/pandas.read_csv.html#pa
-ndas.read_csv](http://pandas.pydata.org/pandas-
+* [Readings CSV files with Pandas](http://pandas.pydata.org/pandas-
 docs/stable/generated/pandas.read_csv.html#pandas.read_csv)
-
-Multiindex-based Indexing (hierarchical indexing) in Pandas
-
-[http://stackoverflow.com/questions/14964493/multiindex-based-indexing-in-
-pandas](http://stackoverflow.com/questions/14964493/multiindex-based-indexing-
-in-pandas)
-
-Benefits of panda's multiindex?
-
-[http://stackoverflow.com/questions/13226029/benefits-of-pandas-
-multiindex](http://stackoverflow.com/questions/13226029/benefits-of-pandas-
-multiindex)
+* [Multiindex-based Indexing (hierarchical indexing) in Pandas](http://stackoverflow.com/questions/14964493/multiindex-based-indexing-in-pandas)
+* [Benefits of panda's multiindex?](http://stackoverflow.com/questions/13226029/benefits-of-pandas-multiindex)
+* [Using SQL, Pandas, and Python to Work With Data](http://johnbeieler.org/blog/2013/06/06/using-sql/)
 
 
-**Tutorials with scikit-learn**
-* [https://www.kaggle.com/wiki/GettingStartedWithPythonForDataScience/history/971](https://www.kaggle.com/wiki/GettingStartedWithPythonForDataScience/history/971)
+**Tutorials: Scikit-Learn**
+* **Kaggle**: [Getting Started with Python for Data Science](https://www.kaggle.com/wiki/GettingStartedWithPythonForDataScience)
 * [http://blog.yhathq.com/posts/naive-bayes-in-
 python.html](http://blog.yhathq.com/posts/naive-bayes-in-python.html)
 * [http://blog.yhathq.com/posts/classification-using-knn-and-
