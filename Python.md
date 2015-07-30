@@ -4,38 +4,17 @@
 * [MLib - Spark's Scalable Machine Learning Library](https://spark.apache.org/docs/latest/mllib-guide.html)
 * [The Dato Machine Learning Platform](https://dato.com/products/index.html)
 
+## Getting Started / Help ##
+
 **[The Hitchhiker’s Guide to Python!](http://docs.python-guide.org/en/latest/)**: This opinionated guide exists to provide both novice and expert Python developers a best-practice handbook to the installation, configuration, and
 usage of Python on a daily basis.
 
-[http://docs.python-guide.org/en/latest/](http://docs.python-
-guide.org/en/latest/)
+[How to Develop Quality Python Code: Workflows and Development Tools](https://districtdatalabs.silvrback.com/how-to-develop-quality-python-code), [Main Site](https://districtdatalabs.silvrback.com/)
 
+[Getting Started with Python for Data Science](https://www.kaggle.com/wiki/GettingStartedWithPythonForDataScience)
 
-How to Develop Quality Python Code: Workflows and Development Tools
-
-[https://districtdatalabs.silvrback.com/how-to-develop-quality-python-
-code](https://districtdatalabs.silvrback.com/how-to-develop-quality-python-
-code)
-
-[https://districtdatalabs.silvrback.com](https://districtdatalabs.silvrback.co
-m/)
-
-
-Getting Started with Python for Data Science
-
-[https://www.kaggle.com/wiki/GettingStartedWithPythonForDataScience](https://w
-ww.kaggle.com/wiki/GettingStartedWithPythonForDataScience)
-
-
-Python Scientific Lecture Notes
-
-[https://scipy-lectures.github.io/index.html](https://scipy-
-lectures.github.io/index.html)
-
-Understanding indexing and slicing of arrays -
-
-[http://scipy-lectures.github.io/intro/numpy/numpy.html#indexing-and-
-slicing](http://scipy-lectures.github.io/intro/numpy/numpy.html#indexing-and-
+[Python Scientific Lecture Notes](https://scipy-lectures.github.io/index.html)
+[Understanding indexing and slicing of arrays](http://scipy-lectures.github.io/intro/numpy/numpy.html#indexing-and-
 slicing)
 
 
