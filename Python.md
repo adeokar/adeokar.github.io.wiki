@@ -190,6 +190,8 @@ Pandas Tutorial
 [http://www.bearrelroll.com/2013/05/python-pandas-
 tutorial/](http://www.bearrelroll.com/2013/05/python-pandas-tutorial/)
 
+[(Tutorial) pandas: Data Handling and Analysis in Python](http://byumcl.bitbucket.org/bootcamp2013/labs/pandas.html)
+
 New York City Condominium Building Pricing Research (Downloaded using
 SourceTree)
 
