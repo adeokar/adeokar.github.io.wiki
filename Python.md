@@ -13,56 +13,26 @@ usage of Python on a daily basis.
 
 [Getting Started with Python for Data Science](https://www.kaggle.com/wiki/GettingStartedWithPythonForDataScience)
 
-[Python Scientific Lecture Notes](https://scipy-lectures.github.io/index.html)
-[Understanding indexing and slicing of arrays](http://scipy-lectures.github.io/intro/numpy/numpy.html#indexing-and-
+[Python Scientific Lecture Notes](https://scipy-lectures.github.io/index.html) -> [Understanding indexing and slicing of arrays](http://scipy-lectures.github.io/intro/numpy/numpy.html#indexing-and-
 slicing)
 
-
-Python for Data Analysis: The Landscape of Tutorials
-
-[http://datacommunitydc.org/blog/2013/07/python-for-data-analysis-the-
-landscape-of-tutorials/](http://datacommunitydc.org/blog/2013/07/python-for-
+[Python for Data Analysis: The Landscape of Tutorials](http://datacommunitydc.org/blog/2013/07/python-for-
 data-analysis-the-landscape-of-tutorials/)
 
+[WikiBooks on Python](http://en.wikibooks.org/wiki/Subject:Python_programming_language)
 
-WikiBooks on Python - [http://en.wikibooks.org/wiki/Subject:Python_programming
-_language](http://en.wikibooks.org/wiki/Subject:Python_programming_language)
-
-
-EnThought On Demand Training
-
-[https://training.enthought.com/?utm_source=academic-subscriber&utm_medium=ema
-il&utm_campaign=invite1#/courses](https://training.enthought.com/?utm_source
+[EnThought On Demand Training](https://training.enthought.com/?utm_source
 =academic-subscriber&utm_medium=email&utm_campaign=invite1#/courses)
 
-
-A gallery of interesting IPython Notebooks
-
-[https://github.com/ipython/ipython/wiki/A-gallery-of-interesting-IPython-
-Notebooks](https://github.com/ipython/ipython/wiki/A-gallery-of-interesting-
+[A gallery of interesting IPython Notebooks](https://github.com/ipython/ipython/wiki/A-gallery-of-interesting-
 IPython-Notebooks)
 
+[Will It Python?](http://slendrmeans.wordpress.com/will-it-python/)
 
-Will It Python?
+[50 Examples for Teaching Python](https://fiftyexamples.readthedocs.org/en/latest/intro.html)
 
-[http://slendrmeans.wordpress.com/will-it-
-python/](http://slendrmeans.wordpress.com/will-it-python/)
-
-
-50 Examples for Teaching Python
-
-[https://fiftyexamples.readthedocs.org/en/latest/intro.html](https://fiftyexam
-ples.readthedocs.org/en/latest/intro.html)
-
-
-Turtle Academy
-
-The easy way to learn programming
-
-Turtle Academy makes it surprisingly easy to start creating amazing shapes
+** [Turtle Academy](http://turtleacademy.com/) ** : The easy way to learn programming - Turtle Academy makes it surprisingly easy to start creating amazing shapes
 using the LOGO language
-
-[http://turtleacademy.com](http://turtleacademy.com/)
 
 
 Collecting Twitter data from the API using Python
