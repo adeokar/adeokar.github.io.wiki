@@ -420,3 +420,6 @@ Language Toolkit by Steven Bird, Ewan Klein, and Edward Loper
 [Using Gradient Boosted Trees to Predict Bike Sharing Demand](http://blog.dato.com/using-gradient-boosted-trees-to-predict-bike-sharing-demand)
 
 ***
+
+[Continuations Made Simple and Illustrated 
+Denys Duchier](https://www.ps.uni-saarland.de/~duchier/python/continuations.html)
